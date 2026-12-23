@@ -30,7 +30,7 @@ Pi extension for extracting questions and decisions from the latest assistant re
 
 - Update behavioral tests whenever executable behavior changes. Exercise the installed Pi loader and event runner; use its scripted provider for model extraction without network calls or credentials.
 - Enforce at least 90% line and function coverage of non-test source, including unexecuted modules through the coverage preload. Exclude tests and fixtures; exclude `scripts/` if introduced.
-- Consume the shared `@alexgorbatchev/pi-test-isolation` runner and preload from a pinned GitHub tag; never copy the implementation here.
+- Consume the shared `@alexgorbatchev/pi-test-isolation` runner and preload from GitHub, pinned to a full commit SHA; never copy the implementation here.
 - Keep Bun environment-file loading disabled. Direct `bun test` must fail outside isolation.
 - Tests remove owned files and processes on every outcome. The supervisor waits for its process group before removing private home, caches, sessions, and scratch; it is not a filesystem sandbox.
 - Compare checkout scratch, system temporary files, and processes before and after test changes.
